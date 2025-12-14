@@ -8,4 +8,4 @@ For that, and to ease exchanges across site administrators, we have launched a D
 
 **https://reva-community.web.cern.ch**
 
-Please feel free to discuss there any related topic, we'll strive to keep in contact and respond to your queries!
+Where the [Documentation category](https://reva-community.web.cern.ch/t/about-the-documentation-category/12) is dedicated to issues with documentation. Please feel free to discuss there, we'll strive to keep in contact and respond to your queries!
