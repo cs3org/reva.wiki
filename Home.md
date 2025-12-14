@@ -6,6 +6,6 @@ The current documentation requires some care in order to update it to the latest
 
 For that, and to ease exchanges across site administrators, we have launched a Discourse instance at:
 
-**https://reva-community.web.cern.ch**
+### https://reva-community.web.cern.ch
 
 Where the [Documentation category](https://reva-community.web.cern.ch/t/about-the-documentation-category/12) is dedicated to issues with the documentation. Please feel free to discuss there, we'll strive to keep in contact and respond to your queries!
